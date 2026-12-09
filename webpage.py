@@ -106,7 +106,7 @@ def logout():
         username = request.cookies.get("username")
         app.logger.info(f'{ip} has logged out from "{username}"!')
     else:
-        app.logger.warning(f'{ip} has logged out with no username, possible IDOR!')
+        app.logger.warning(f'{ip} has logged out with no username, possible cookie tampering!')
     resp.delete_cookie('admin')
     resp.delete_cookie('username')
     ip_tracker(ip,"logout")
