@@ -9,7 +9,7 @@ First of all, this is a web app. It contains:
 - **Home Tab:** A contact form that gets forwarded into a SQLite database once submitted.
 - **Contacts:** An authorization-gated list of all the submissions from the home tab.
 - **Login:** Login field with predefined accounts.
-- **phpmyadmin.php:** Honeypot path.
+- **phpadmin.php:** Honeypot path.
 
 ## SQLite Database
 
