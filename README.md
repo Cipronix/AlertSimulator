@@ -40,3 +40,5 @@ First of all, this is a web app. It contains:
 - It does not check for different IPs getting on the same account (impossible travel, etc.).
 - It does not limit requests from IPs.
 - No DoS or DDoS flags.
+
+![AlertSimulator log screenshot](log%20screenshot.jpeg)
