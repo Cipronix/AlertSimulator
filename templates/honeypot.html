@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    .hp-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 30vh;
+        font-family: Consolas, Monaco, "Courier New", monospace;
+    }
+    .box {
+        border: 1px solid #1e293b;
+        background-color: #0f172a;
+        color: #38bdf8;
+        padding: 2rem 2.5rem;
+        border-radius: 6px;
+        text-align: center;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+    }
+    .box h1 {
+        margin: 0 0 0.75rem;
+        font-size: 1.5rem;
+    }
+    .box p {
+        margin: 0;
+        color: #94a3b8;
+        font-size: 0.95rem;
+    }
+</style>
+
+<div class="hp-wrapper">
+    <div class="box">
+        <h1>Welcome to the honeypot :)</h1>
+        <p>Request details logged.</p>
+    </div>
+</div>
+{% endblock %}

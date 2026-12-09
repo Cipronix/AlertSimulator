@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generic Web App</title>
+    <style>p.ex1{font-family: "Comic Sans MS", "Chalkboard SE", "Papyrus", cursive, sans-serif;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    display: inline-block;
+    border: none;
+    outline: none;
+    background: linear-gradient(90deg, #ff0080, #ff8c00, #ffd700, #00e676, #00b0ff, #d500f9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 3px 3px 0px rgba(255, 0, 128, 0.25);
+    transform: rotate(-2deg);
+    transition: transform 0.2s ease;}</style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+            <p class="ex1">Generic Web App</p>
+          <li><a href="{{ url_for('index') }}">Home</a>
+          <li><a href="{{url_for('view_contacts')}}">Contacts</a></li>
+          <li><a href="{{url_for('login')}}">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      {% block content %}
+      {% endblock %}
+    </main>
+  </body>
+</<html>
